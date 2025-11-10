@@ -1,0 +1,12 @@
+pandas
+openai>=1.50.0
+python-dotenv
+sqlalchemy
+mysql-connector-python
+requests
+tqdm
+tenacity
+tiktoken
+pydantic>=2.9.0
+openpyxl
+lxml
